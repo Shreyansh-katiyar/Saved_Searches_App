@@ -1,0 +1,157 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, sans-serif;
+  background: #f4f6fb;
+  color: #1f2937;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app-shell {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+header {
+  margin-bottom: 32px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: clamp(2rem, 2.5vw, 3rem);
+}
+
+p {
+  margin: 0;
+  color: #475569;
+}
+
+main {
+  display: grid;
+  gap: 24px;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  padding: 24px;
+}
+
+.saved-search-form {
+  display: grid;
+  gap: 16px;
+}
+
+.saved-search-form label {
+  display: grid;
+  gap: 8px;
+  font-size: 0.95rem;
+}
+
+.saved-search-form input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.saved-search-form button {
+  width: fit-content;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 999px;
+  background: #2563eb;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.saved-search-form button:disabled {
+  background: #93c5fd;
+  cursor: not-allowed;
+}
+
+.saved-search-list {
+  display: grid;
+  gap: 14px;
+}
+
+.saved-search-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 18px;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #f8fafc;
+}
+
+.saved-search-card h3 {
+  margin: 0 0 8px;
+}
+
+.query-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.saved-search-card button {
+  padding: 10px 16px;
+  border: 1px solid #2563eb;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #2563eb;
+  cursor: pointer;
+}
+
+.status-row {
+  margin-top: 16px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  color: #475569;
+}
+
+.error {
+  color: #b91c1c;
+}
+
+.replay-card {
+  padding: 18px;
+  border-radius: 16px;
+  background: #eef2ff;
+  color: #1e293b;
+}
+
+.replay-card pre {
+  margin: 12px 0 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.validation-error {
+  color: #b91c1c;
+  margin: 0;
+}
+
+.empty-state {
+  color: #64748b;
+}
